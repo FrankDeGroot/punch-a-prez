@@ -1,4 +1,4 @@
-# Punch the Prez
+# Punch-a-Prez
 
 My own take on the [chimp](https://github.com/pygame/pygame/blob/main/examples/chimp.py) example, because I'd rather not punch an innocent animal.
 
